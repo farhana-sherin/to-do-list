@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+    list-style: none;
+    text-decoration: none;
+}
+
+body{
+    background-image: url(./images/view-school-items-blue-background_23-2148565041.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:320px;
+    align-items: center;
+    text-align: center;
+}
+
+.right{
+   
+    margin: 60px 0;
+}
+
+input{
+    border-radius: 10px;
+    padding: 10px ;
+    text-align: center;
+}
+
+button{
+    padding: 10px;
+    border-radius: 12px;
+    background-color: rgb(225, 235, 248);
+    color:brown;
+    font-size: 15px;
+}
+label{
+    font-size: 30px;
+}
+h1{
+    padding-bottom: 50px;
+}
+
+ul{
+    align-items: center;
+    text-align: center;
+    
+     font-size: 30px;
+     width: 100%;
+  
+
+}
+li{ 
+    align-items: center;
+    text-align:center ;
+    background-color: rgb(186, 211, 46);
+    margin: 10px 100px;
+}
+
+.absenteece{
+ margin: 10px;
+ background-color: rgb(241, 155, 115);
+ 
+}
+.total{
+    background-color: rgb(59, 178, 207);
+    color:black;
+}
+.addbtn{
+    background-color: blue;
+    color: aliceblue;
+}
